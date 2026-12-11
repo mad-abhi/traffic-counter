@@ -2,6 +2,14 @@
 
 Count cars, motorcycles, buses, and trucks crossing a line in prerecorded video. YOLO26 detects vehicles and ByteTrack assigns IDs. The counter uses the bottom center of each vehicle box and records at most one crossing per track ID.
 
+## Tools used
+
+- **Python 3.11** runs the command-line app, counts line crossings, and exports the CSV.
+- **Ultralytics YOLO26 Nano** detects cars, motorcycles, buses, and trucks in each frame.
+- **ByteTrack** follows detections across frames and assigns a track ID to each vehicle.
+- **PyTorch** runs the detection model on the CPU by default and supports CUDA when configured.
+- **OpenCV** reads video frames, draws the overlays, and writes the annotated MP4.
+
 ## Night traffic example
 
 [![Annotated nighttime traffic with a yellow counting line](examples/night-traffic-preview.jpg)](examples/night-traffic.mp4)
