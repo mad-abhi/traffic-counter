@@ -1,0 +1,7 @@
+frame,time_seconds,track_id,vehicle,direction
+88,2.933,4,car,A to B
+226,7.533,18,car,A to B
+324,10.800,24,car,A to B
+484,16.133,25,car,A to B
+549,18.300,31,car,A to B
+630,21.000,35,bus,A to B
